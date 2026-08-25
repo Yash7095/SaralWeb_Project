@@ -1,0 +1,15 @@
+{
+  "name": "persistent-priority-queue",
+  "version": "1.0.0",
+  "description": "Persistent priority queue implemented with Node.js, PostgreSQL, and binary heaps.",
+  "main": "module.js",
+  "scripts": {
+    "start": "node module.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
